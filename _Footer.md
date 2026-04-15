@@ -1,5 +1,3 @@
----
-
 ## 🔗 Quick Links
 - 🏠 [Home](Home)
 - ⚙️ [Installation Guide](Installation-Guide)
